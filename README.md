@@ -1,8 +1,3 @@
-<p align="center">
-  <img src="koi/koi.gif" width="320" alt="A pixel-art koi drawn from my GitHub activity" />
-</p>
-<p align="center"><sub>A koi drawn from my GitHub activity, redrawn every day.</sub></p>
-
 
 <p align="center">
   <img src="koi/koi.gif" width="320" alt="A pixel-art koi drawn from my GitHub activity" />
